@@ -8,58 +8,58 @@
 <meta name="claude:search" content="Citizens School Google Ads search term audit for 9 to 15 December 2026. It summarizes Search spend, clicks and conversions, flags zero-conversion waste and broad-match leakage, lists harvesting and negative keyword recommendations, and includes a filterable table of every spending search term.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..700&family=Spline+Sans+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Commissioner:wght@400;500;600&amp;family=Outfit:wght@500;600;700&amp;family=Red+Hat+Mono:wght@500;600&amp;display=swap" rel="stylesheet">
 <style>
 *{box-sizing:border-box}
-:root{--paper:#F3EFE4;--paper2:#E9E2D0;--card:#FBF8F0;--ink:#1C1913;--ink2:#6C6452;--line:#D9D1BE;--line2:#BCB29A;--accent:#C13A12;--accent-ink:#9A2D0E;--good:#1E7A46;--bad:#B42318;--warn:#9A6B00;--good-bg:#E3EFE6;--bad-bg:#F9E8E5;--warn-bg:#FBF0D9;color-scheme:light}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#1C1913;--paper2:#2A251C;--card:#26221B;--ink:#F3EFE4;--ink2:#B8AFA0;--line:#3D372C;--line2:#5A5344;--accent:#FF7A4D;--accent-ink:#FFA07A;--good:#7FD6A4;--bad:#FF9A8A;--warn:#FFD27A;--good-bg:#1E3329;--bad-bg:#3A201C;--warn-bg:#3A2F18;color-scheme:dark}}
-:root[data-theme="dark"]{--paper:#1C1913;--paper2:#2A251C;--card:#26221B;--ink:#F3EFE4;--ink2:#B8AFA0;--line:#3D372C;--line2:#5A5344;--accent:#FF7A4D;--accent-ink:#FFA07A;--good:#7FD6A4;--bad:#FF9A8A;--warn:#FFD27A;--good-bg:#1E3329;--bad-bg:#3A201C;--warn-bg:#3A2F18;color-scheme:dark}
-body{background:var(--paper);color:var(--ink);font-family:'Archivo',Helvetica,Arial,sans-serif;font-size:15px;line-height:1.55;margin:0}
+:root{--paper:#F7FAF8;--paper2:#F1F4F2;--card:#FFFFFF;--ink:#181C1B;--ink2:#3E4943;--line:#BDC9C1;--line2:#6E7A73;--accent:#005D42;--accent-ink:#005D42;--chart:#0B57A4;--good:#047857;--bad:#BA1A1A;--warn:#904D00;--good-bg:#D9E5DD;--bad-bg:#FFDAD6;--warn-bg:#FDEBD7;color-scheme:light}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){--paper:#101413;--paper2:#272B2A;--card:#1C201F;--ink:#E0E3E1;--ink2:#BDC9C1;--line:#3E4943;--line2:#88938C;--accent:#7BD8B1;--accent-ink:#7BD8B1;--chart:#A8C9EB;--good:#7BD8B1;--bad:#FFB4AB;--warn:#FFB77D;--good-bg:#1C201F;--bad-bg:#93000A;--warn-bg:#3C1C00;color-scheme:dark}}
+:root[data-theme="dark"]{--paper:#101413;--paper2:#272B2A;--card:#1C201F;--ink:#E0E3E1;--ink2:#BDC9C1;--line:#3E4943;--line2:#88938C;--accent:#7BD8B1;--accent-ink:#7BD8B1;--chart:#A8C9EB;--good:#7BD8B1;--bad:#FFB4AB;--warn:#FFB77D;--good-bg:#1C201F;--bad-bg:#93000A;--warn-bg:#3C1C00;color-scheme:dark}
+body{background:var(--paper);color:var(--ink);font-family:'Commissioner',sans-serif;font-size:15px;line-height:1.55;margin:0}
 .wrap{max-width:1180px;margin:0 auto;padding-top:28px;padding-bottom:56px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
-h1{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:clamp(30px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:8px 0 10px;text-wrap:balance}
-h2{font-family:'Fraunces',Georgia,serif;font-weight:560;font-size:26px;line-height:1.15;margin:36px 0 6px}
+h1{font-family:'Outfit',sans-serif;font-weight:560;font-size:clamp(30px,5vw,52px);line-height:1.05;letter-spacing:-.02em;margin:8px 0 10px;text-wrap:balance}
+h2{font-family:'Outfit',sans-serif;font-weight:560;font-size:26px;line-height:1.15;margin:36px 0 6px}
 h3{font-size:16px;margin:22px 0 6px}
 p{margin:8px 0;max-width:72ch}
-.kicker{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink);font-weight:600}
+.kicker{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:12px;letter-spacing:.18em;text-transform:uppercase;color:var(--accent-ink);font-weight:600}
 .sub{font-size:17px;color:var(--ink2);max-width:72ch}
-.meta{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:12.5px;color:var(--ink2);border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px}
+.meta{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:12.5px;color:var(--ink2);border-top:2px solid var(--ink);border-bottom:1px solid var(--line);padding:10px 0;margin-top:18px;display:flex;flex-wrap:wrap;gap:8px 22px}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(142px,1fr));gap:10px;margin-top:20px}
 .kpi{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--ink);padding:14px 16px 12px;min-width:0}
 .kpi.hot{border-top-color:var(--accent)}
-.kpi .lab{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
-.kpi .val{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:26px;font-weight:600;margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
+.kpi .lab{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--ink2)}
+.kpi .val{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:26px;font-weight:600;margin-top:6px;font-variant-numeric:tabular-nums;white-space:nowrap}
 .kpi .note{font-size:12.5px;color:var(--ink2);margin-top:2px}
 .verdict{border-left:6px solid var(--accent);background:var(--card);padding:18px 20px;margin-top:22px}
 .verdict p{margin:0}
 .verdict strong{color:var(--accent-ink)}
 .ctx{display:flex;flex-wrap:wrap;gap:10px 28px;background:var(--paper2);border:1px solid var(--line);padding:12px 16px;margin-top:14px;font-size:13.5px}
-.ctx b{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums}
+.ctx b{font-family:'Red Hat Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums}
 .barrow{display:grid;grid-template-columns:minmax(150px,240px) 1fr 92px;gap:12px;align-items:center;padding:7px 0;border-bottom:1px solid var(--line);font-size:14px}
 .barrow .bl{min-width:0;overflow-wrap:anywhere}
-.barrow .bv{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.barrow .bv{font-family:'Red Hat Mono',ui-monospace,monospace;text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
 .track{height:14px;background:var(--paper2);border:1px solid var(--line)}
 .fill{display:block;height:100%;background:var(--ink)}
 .fill.acc{background:var(--accent)}
 .tscroll{overflow-x:auto;border:1px solid var(--line);background:var(--card);margin-top:12px}
 table{border-collapse:collapse;width:100%;font-size:13.5px;min-width:680px}
-th{background:var(--paper2);text-align:left;font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px 12px;border-bottom:2px solid var(--ink);white-space:nowrap}
+th{background:var(--paper2);text-align:left;font-family:'Red Hat Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;padding:10px 12px;border-bottom:2px solid var(--ink);white-space:nowrap}
 th.sortable{cursor:pointer;user-select:none}
 td{padding:9px 12px;border-bottom:1px solid var(--line);vertical-align:top}
-td.num,th.num{text-align:right;font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
+td.num,th.num{text-align:right;font-family:'Red Hat Mono',ui-monospace,monospace;font-variant-numeric:tabular-nums;white-space:nowrap}
 tbody tr:hover{background:var(--paper2)}
-.tag{display:inline-block;font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:11px;padding:2px 8px;border:1px solid var(--line2);white-space:nowrap}
+.tag{display:inline-block;font-family:'Red Hat Mono',ui-monospace,monospace;font-size:11px;padding:2px 8px;border:1px solid var(--line2);white-space:nowrap}
 .tag.good{color:var(--good);border-color:var(--good);background:var(--good-bg)}
 .tag.bad{color:var(--bad);border-color:var(--bad);background:var(--bad-bg)}
 .tag.warn{color:var(--warn);border-color:var(--warn);background:var(--warn-bg)}
 .tag.brand{color:var(--accent-ink);border-color:var(--accent-ink);background:var(--bad-bg)}
 .small{font-size:12.5px;color:var(--ink2)}
 .controls{display:flex;flex-wrap:wrap;gap:10px;align-items:end;margin-top:14px}
-.controls label{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);display:block;margin-bottom:5px}
+.controls label{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:11px;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);display:block;margin-bottom:5px}
 .controls input[type="search"],.controls select{font:inherit;font-size:14px;padding:9px 12px;border:1px solid var(--line2);background:var(--card);color:var(--ink);border-radius:0}
 .controls input[type="search"]{min-width:min(280px,80vw)}
 .check{display:flex;align-items:center;gap:8px;font-size:14px;padding-bottom:9px}
-pre{background:var(--card);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
-.btn{font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:9px 14px;cursor:pointer}
+pre{background:var(--card);border:1px solid var(--line);padding:14px 16px;overflow-x:auto;font-family:'Red Hat Mono',ui-monospace,monospace;font-size:13px;line-height:1.6;white-space:pre-wrap;overflow-wrap:anywhere}
+.btn{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:12px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;background:var(--ink);color:var(--paper);border:1px solid var(--ink);padding:9px 14px;cursor:pointer}
 .btn:hover{background:var(--accent);border-color:var(--accent)}
 .btn:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible,th:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
 .copystat{font-size:12.5px;color:var(--good);min-height:1.2em}
@@ -68,10 +68,18 @@ pre{background:var(--card);border:1px solid var(--line);padding:14px 16px;overfl
 ul.tight{margin:6px 0;padding-left:20px}
 ul.tight li{margin:4px 0}
 .foot{border-top:2px solid var(--ink);margin-top:44px;padding-top:14px;font-size:12.5px;color:var(--ink2)}
+
+/* Citizens branding (assets/branding.html): 4px cards, 2px tags/bars, chart blue */
+.kpi,.tscroll,pre,.ctx,.verdict{border-radius:4px}
+.tag,.track,.fill{border-radius:2px}
+.fill{background:var(--chart)}
+.btn,.controls input[type=search],.controls select{border-radius:4px}
+h1{font-weight:700;letter-spacing:-.5px}
+h2{font-weight:600}
 </style>
 </head>
 <body>
-<nav style="background:var(--ink);color:var(--paper);display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:10px 16px;font-family:'Spline Sans Mono',ui-monospace,Menlo,monospace;font-size:12.5px;letter-spacing:.04em"><span style="font-weight:600;letter-spacing:.18em">CITIZENS SCHOOL</span><a href="index.html" style="color:var(--paper);text-decoration:none">Monthly report deck →</a><a href="search-term-audit-9-15-dec-2026.html" style="color:var(--paper);text-decoration:underline;text-underline-offset:3px">Search term audit · 9–15 Dec 2026</a></nav>
+<nav style="background:var(--ink);color:var(--paper);display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;padding:10px 16px;font-family:'Red Hat Mono',ui-monospace,monospace;font-size:12.5px;letter-spacing:.04em"><span style="font-weight:600;letter-spacing:.18em">CITIZENS SCHOOL</span><a href="index.html" style="color:var(--paper);text-decoration:none">Monthly report deck →</a><a href="search-term-audit-9-15-dec-2026.html" style="color:var(--paper);text-decoration:underline;text-underline-offset:3px">Search term audit · 9–15 Dec 2026</a></nav>
 
 <main class="wrap">
 <header>
