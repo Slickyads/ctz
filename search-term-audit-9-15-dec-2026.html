@@ -89,6 +89,18 @@ h1{overflow-wrap:break-word}
 .fixcard{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:4px;padding:16px 18px;min-width:0}
 .fixcard h3{margin-top:0}
 @media(max-width:760px){.fixgrid{grid-template-columns:1fr}}
+
+.funnel{margin-top:14px;background:var(--card);border:1px solid var(--line);border-radius:4px;padding:16px 18px}
+.fstep{display:grid;grid-template-columns:minmax(150px,210px) 1fr 172px;gap:12px;align-items:center;padding:5px 0}
+.fstep .flab{font-weight:600;min-width:0;overflow-wrap:anywhere}
+.ftrack{display:block;height:34px;background:var(--paper2);border:1px solid var(--line);border-radius:2px;min-width:0}
+.ffill{display:block;height:100%;background:var(--chart);border-radius:2px}
+.ffill.op2{opacity:.78}
+.ffill.op3{opacity:.55}
+.ffill.end{background:var(--accent);opacity:1}
+.fstep .fval{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:12.5px;text-align:right;font-variant-numeric:tabular-nums}
+.fdrop{font-family:'Red Hat Mono',ui-monospace,monospace;font-size:12px;color:var(--ink2);padding:3px 0 3px 0}
+@media(max-width:760px){.fstep{grid-template-columns:104px 1fr 118px}.fstep .fval{font-size:11.5px}}
 </style>
 <script>var t=null;try{t=localStorage.getItem('citizens-search-theme');}catch(e){}document.documentElement.dataset.theme=(t==='dark')?'dark':'light';</script>
 </head>
@@ -114,6 +126,27 @@ h1{overflow-wrap:break-word}
 <div class="ctx"><span>Account total <b>AED 3,301.27</b> · 44 conv.</span><span>Performance Max <b>AED 2,017.35</b> · 39 conv. (88.6% of account)</span><span>All Search <b>AED 1,283.93</b> · 5 conv.</span><span>This report covers listed Search terms: <b>AED 1,051.88</b> · 4 conv.</span></div>
 <div class="verdict"><p><strong>Verdict:</strong> AED 874.19 (83.1%) of Search spend produced zero conversions in this 7-day window. Only 3 of 723 terms converted. Broad match drove two-thirds of spend, 641 terms (88.7%) never earned a click, and even Citizens’ own brand terms spent AED 95.62 across 31 clicks with no conversion - fix the negatives and harvest list below first, then check brand conversion tracking over a longer window before touching bids.</p></div>
 
+
+<h2>Funnel - impressions to enquiries</h2>
+<p>How Search demand moves in 7 days. Bar widths are square-root scaled so the small end stays visible - labels show the true values. The funnel breaks at the first step (91% of impressions never click) and again between pageview and enquiry (97 of 101 pageviews do not convert).</p>
+<div class="funnel">
+<div class="fstep"><span class="flab">Impressions</span><span class="ftrack"><span class="ffill" style="width:100.0%"></span></span><span class="fval">1,649 - 100% - every auction Search entered</span></div>
+<div class="fstep"><span class="flab">Clicks</span><span class="ftrack"><span class="ffill op2" style="width:30.1%"></span></span><span class="fval">149 - 9.0% clicked</span></div>
+<div class="fdrop">Step conversion 9.0% - 1,500 lost at this step</div>
+<div class="fstep"><span class="flab">Pageviews</span><span class="ftrack"><span class="ffill op3" style="width:24.7%"></span></span><span class="fval">101 - 6.1% of impressions</span></div>
+<div class="fdrop">Step conversion 67.8% - 48 lost at this step</div>
+<div class="fstep"><span class="flab">Enquiries (Leads_Submit)</span><span class="ftrack"><span class="ffill end" style="width:4.9%"></span></span><span class="fval">4 - 0.24% of impressions</span></div>
+<div class="fdrop">Step conversion 4.0% - 97 lost at this step</div>
+<div class="fdrop">Zero-click leakage inside impressions: 1,102 impressions (66.8%) came from 641 terms that never clicked.</div>
+</div>
+<p class="small">All 4 conversions arrived via the lead form (Leads_Submit = Admission). Book a Tour: 0 - WhatsApp: 0 - Click to call: 0 in Search this week, so every other enquiry path is currently dark. The Campaign fix plan below targets the two big leaks: zero-click impressions at the top, and pageview-to-enquiry drop-off at the bottom.</p>
+<h3>Funnel by campaign</h3>
+<div class="tscroll"><table><thead><tr><th>Campaign</th><th class="num">Impr.</th><th class="num">Clicks (% of impr.)</th><th class="num">Pageviews</th><th class="num">Enquiries</th><th class="num">Click to enquiry</th></tr></thead><tbody>
+<tr><td><strong>Competitors Search</strong></td><td class="num">736</td><td class="num">76 (10.3%)</td><td class="num">55</td><td class="num">3</td><td class="num">3.9%</td></tr>
+<tr><td><strong>Admission Search (generic)</strong></td><td class="num">789</td><td class="num">48 (6.1%)</td><td class="num">36</td><td class="num">1</td><td class="num">2.1%</td></tr>
+<tr><td><strong>Brand Search</strong></td><td class="num">117</td><td class="num">25 (21.4%)</td><td class="num">10</td><td class="num">0</td><td class="num">0.0%</td></tr>
+</tbody></table></div>
+<p class="small">Brand Search clicks best (21.4% CTR) but converts zero - tracking/landing fix first. Generic Admission Search buys the most impressions after Competitors yet clicks worst (6.1%) - competitor-name leakage and vague location terms dilute relevance before the click.</p>
 <h2>Where Search spend went</h2>
 <p class="small">Bars scale to the largest slice in each group. Totals below exclude the export’s “Total:” rows.</p>
 <h3>By campaign</h3>
