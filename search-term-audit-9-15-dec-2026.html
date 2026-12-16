@@ -84,6 +84,11 @@ h2{font-weight:600}
 .kpi .val{font-size:clamp(15px,1.35vw,18px);white-space:normal;overflow-wrap:anywhere;line-height:1.2}
 tbody td:first-child{overflow-wrap:anywhere}
 h1{overflow-wrap:break-word}
+
+.fixgrid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:14px}
+.fixcard{background:var(--card);border:1px solid var(--line);border-top:3px solid var(--accent);border-radius:4px;padding:16px 18px;min-width:0}
+.fixcard h3{margin-top:0}
+@media(max-width:760px){.fixgrid{grid-template-columns:1fr}}
 </style>
 <script>var t=null;try{t=localStorage.getItem('citizens-search-theme');}catch(e){}document.documentElement.dataset.theme=(t==='dark')?'dark':'light';</script>
 </head>
@@ -216,6 +221,56 @@ citizens school dubai</pre>
 <p>Admission Search (Location-Based) generated 393 mapped terms with AED 356.11 spend and 1 conversion. Competitor names leaking into a generic campaign duplicate Competitors Search and split budget. Add the step-2 negatives there too, then review Phrase close variants weekly.</p>
 <h3>6 · Arabic is a gap, not yet a verdict</h3>
 <p>40 Arabic terms produced only 3 clicks (AED 13.75) and 101 Search-term Pageviews overall, with 57 terms reaching a pageview but no conversion. That pattern - arrival without enquiry - points to landing-page and language alignment, matching the November finding that Arabic creative hooks well but closes-expensively. Keep Arabic broad-match terms under watch; do not spend more until the Arabic landing path converts.</p>
+
+<h2>Campaign fix plan - stop leakage, target tighter</h2>
+<p>Search spend leaks in three places: broad match in the Competitors campaign, competitor names inside the generic Admission campaign, and clicks that reach a pageview but never convert. The fixes below are sequenced so each campaign stops paying for the wrong intent before any budget moves.</p>
+<div class="tscroll"><table><thead><tr><th>Campaign</th><th class="num">Spend</th><th class="num">Conv.</th><th class="num">CPA</th><th class="num">Zero-conv. waste</th><th class="num">Zero-click terms</th><th>Diagnosis</th></tr></thead><tbody>
+<tr><td><strong>Citizens-08 Competitors Search</strong></td><td class="num">AED 612.71 (58%)</td><td class="num">3</td><td class="num">AED 204.24</td><td class="num">AED 466.58 (76%)</td><td class="num">280 terms</td><td><span class="tag warn">Conquesting engine, broad leakage</span></td></tr>
+<tr><td><strong>Citizens-11 Admission Search (generic)</strong></td><td class="num">AED 356.11 (34%)</td><td class="num">1</td><td class="num">AED 356.11</td><td class="num">AED 324.55 (91%)</td><td class="num">354 terms</td><td><span class="tag bad">Generic campaign buying competitor names</span></td></tr>
+<tr><td><strong>Citizens-04 Brand Search</strong></td><td class="num">AED 83.06 (8%)</td><td class="num">0</td><td class="num">-</td><td class="num">AED 83.06 (100%)</td><td class="num">0 terms</td><td><span class="tag warn">Cheapest clicks, zero conversions - fix tracking first</span></td></tr>
+</tbody></table></div>
+<div class="fixgrid">
+<div class="fixcard">
+<h3>Citizens-08 Competitors Search - harvest exact, cut broad waste</h3>
+<p class="small">DBS &amp; Safa ad group: AED 509.94 / 3 conv. - CPA AED 169.98. Broad match alone spent AED 432.88 in this campaign. Keywords targeted ad group: AED 102.77 / 0 conv.</p>
+<ul class="tight">
+<li><strong>Harvest the 2 winners:</strong> add Exact + Phrase for <strong>new indian model school</strong> (2 conv., AED 56.48 CPA) and <strong>nims school al garhoud</strong> (1 conv., AED 33.16 CPA) in their own ad groups, bid 20-30% above broad, then tighten broad.</li>
+<li><strong>Pause keywords targeted ad group</strong> (AED 102.77, 0 conversions, 103 zero-click terms). Its spenders (cosmopolitan international indian school admission, gulf indian high school admission variants) duplicate DBS &amp; Safa with no return. Move the budget to the exact harvest ad groups.</li>
+<li><strong>Campaign-level Exact negatives (AED 257.44/week pool):</strong> crescent english high school, gulf indian high school, indian high school dubai, cosmopolitan international indian school admission, elite english school, central school dubai admission 2026 27 - multi-click, zero conversions, biggest first (crescent english high school alone AED 99.43).</li>
+<li><strong>Protect brand:</strong> add citizen school and citizen school dubai as Exact negatives here - AED 12.56 of brand clicks were bought inside this campaign instead of Brand Search.</li>
+<li><strong>Landing fix:</strong> AED 383.48 reached a pageview with no conversion. Give conquesting clicks a competitor-aware landing path (fees, Open Day, admissions steps) and matching headlines - check ad relevance and landing experience in Google Ads before scaling bids.</li>
+</ul>
+</div>
+<div class="fixcard">
+<h3>Citizens-11 Admission Search - strip competitor leakage, rebuild generic core</h3>
+<p class="small">Location-Based ad group: AED 356.11 / 1 conv. - CPA AED 356.11. Competitor-name terms inside this generic campaign: AED 236.28 (66% of campaign spend), waste AED 204.72.</p>
+<ul class="tight">
+<li><strong>Negative competitor names at campaign level (AED 52.30 tier-1 pool):</strong> elite school dubai, pristine private school, plus civic leakage names spenders such as credence high school dubai, elite school dubai, dess admissions, pristine school al nahda dubai, pristine private school, apple international school dubai, our own english high school girls dubai, pristine private school admission. Competitor intent belongs in Citizens-08, not the generic campaign.</li>
+<li><strong>Move dess admissions</strong> (1 conv., AED 31.56 CPA) to Citizens-08 as Exact - it converted here by accident of broad match.</li>
+<li><strong>Pause broad, rebuild exact core:</strong> broad spent AED 272.79 for 1 conversion and phrase close variants AED 82.18 for 0. Keep only true admission/location intent (admission, fees, british school in dubai, schools in catchment areas) as Exact/Phrase, cut campaign budget 30-40% for two weeks and shift savings to harvest exact.</li>
+<li><strong>Catchment check:</strong> single-click area terms schools in muhaisnah (AED 19.81) and schools in al nahda 2 dubai (AED 17.61) - confirm each searched area is inside the admissions catchment; negative areas outside it.</li>
+<li><strong>Landing fix:</strong> AED 273.42 pageview-no-conversion spend - generic clicks need an admissions landing path with Book a Tour / WhatsApp actions (both recorded zero this week).</li>
+</ul>
+</div>
+<div class="fixcard">
+<h3>Citizens-04 Brand Search - fix conversion path, do not cut</h3>
+<p class="small">AED 83.06 / 25 clicks at AED 3.32 CPC (cheapest in Search) / 0 conversions. Every brand click reached a pageview with no enquiry.</p>
+<ul class="tight">
+<li><strong>Test Leads_Submit end to end</strong> on the brand landing page and ad destination URLs today - 25 clicks with zero conversions points to tracking or landing friction, not demand.</li>
+<li><strong>Enable call and WhatsApp assets</strong> on brand ads (zero recorded from Search this week) and check sitelinks point to admissions/fees pages, not the homepage.</li>
+<li><strong>Hold budget</strong> until tracking is verified on a 30-day pull. Cheapest CPC in the account - it defends brand terms other schools bid on. Do not negate citizens school terms anywhere; negate them only in non-brand campaigns (see Citizens-08).</li>
+</ul>
+</div>
+<div class="fixcard">
+<h3>Cross-campaign rules - shared negatives and weekly rhythm</h3>
+<ul class="tight">
+<li><strong>One shared negative list</strong> for Citizens-08 + Citizens-11: competitor names that burned in either campaign (tier-1 list above, AED 309.74/week pool) so spend cannot leak back in through the sister campaign.</li>
+<li><strong>Weekly search term review (30 min):</strong> harvest every term with 1+ conversions to Exact; negative every multi-click term at AED 15+ with zero conversions; log zero-click impression terms by campaign (280 in Citizens-08, 354 in Citizens-11 this week).</li>
+<li><strong>Arabic:</strong> split Arabic terms into their own Exact ad group under Citizens-11 with Arabic ads only, once the Arabic landing path converts (40 Arabic terms, 3 clicks, 0 conv. this week - coverage gap, not a proven negative).</li>
+<li><strong>Two-week targets:</strong> zero-conversion waste 83% to under 40%, Search CPA AED 262.97 to under AED 150, by cutting the tier-1 pool and paused ad group (about AED 389/week unique spend) and reinvesting in exact harvest terms only.</li>
+</ul>
+</div>
+</div>
 <h2>Every spending term (82)</h2>
 <p class="small">Filter, search, or sort. Click a column header to re-sort. “0 conv.” on a 7-day window is a signal to review, not proof a term can never convert - confirm negatives on 30 days before bulk uploads.</p>
 <div class="controls">
